@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Read List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sidebar">
+    <h2>📚 My Read List</h2>
+    <nav id="sidebarLinks"></nav>
+  </div>
+
+  <main>
+    <input type="text" id="searchBar" placeholder="Search titles..." />
+    <div id="content"></div>
+  </main>
+
+  <script src="script.js"></script>
+
+  <!-- Floating Add Button -->
+<button id="addBtn">➕</button>
+
+<!-- Modal Form -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <h3>Add New Entry</h3>
+    <label>
+      Category:
+      <select id="categorySelect"></select>
+    </label>
+    <label>
+      Title:
+      <input type="text" id="newTitle" />
+    </label>
+    <label>
+      Tags (comma-separated):
+      <input type="text" id="newTags" />
+    </label>
+    <label>
+      Description:
+      <textarea id="newDesc"></textarea>
+    </label>
+    <div class="modal-actions">
+      <button id="saveEntry">Save</button>
+      <button id="cancelEntry">Cancel</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
